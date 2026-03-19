@@ -1,0 +1,121 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,supportive_message
+10001,focused,1,0.904,0,deep_work,within_15_min,You're in a great mental space. This is an excellent time to dive into focused work. Try this within the next 15 minutes when you have a moment.
+10002,restless,5,0.487,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10003,focused,5,0.846,0,light_planning,within_15_min,You seem focused. Light planning might help you right now. Try this within the next 15 minutes when you have a moment.
+10004,calm,3,0.621,0,rest,later_today,You seem calm. Rest might help you right now.
+10005,calm,2,0.337,1,rest,later_today,You seem calm. Rest might help you right now.
+10006,overwhelmed,1,0.841,0,journaling,within_15_min,You seem overwhelmed. Journaling might help you right now. Try this within the next 15 minutes when you have a moment.
+10007,restless,4,0.856,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10008,calm,4,0.347,1,rest,later_today,You seem calm. Rest might help you right now.
+10009,restless,4,0.946,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10010,overwhelmed,4,0.455,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10011,neutral,4,0.253,1,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10012,restless,1,0.457,0,movement,within_15_min,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Try this within the next 15 minutes when you have a moment.
+10013,focused,3,0.457,0,deep_work,now,You're in a great mental space. This is an excellent time to dive into focused work. Start now — it only takes a few minutes.
+10014,focused,2,0.782,0,light_planning,now,You seem focused. Light planning might help you right now. Start now — it only takes a few minutes.
+10015,calm,3,0.255,1,journaling,later_today,You seem calm and centered. A short journaling session could help you stay grounded.
+10016,neutral,3,0.96,0,light_planning,tomorrow_morning,You seem balanced right now — a great state for light planning or organizing your thoughts. Consider starting tomorrow morning with this intention.
+10017,mixed,4,0.886,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10018,mixed,5,0.968,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10019,focused,4,0.976,0,deep_work,now,You're in a great mental space. This is an excellent time to dive into focused work. Start now — it only takes a few minutes.
+10020,calm,4,0.444,1,rest,tonight,You seem calm. Rest might help you right now. Tonight before bed would be a good time for this.
+10021,overwhelmed,5,0.507,1,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10022,calm,2,0.49,0,journaling,later_today,You seem calm and centered. A short journaling session could help you stay grounded.
+10023,neutral,4,0.948,0,light_planning,tomorrow_morning,You seem balanced right now — a great state for light planning or organizing your thoughts. Consider starting tomorrow morning with this intention.
+10024,neutral,2,0.4,1,light_planning,tomorrow_morning,You seem balanced right now — a great state for light planning or organizing your thoughts. Consider starting tomorrow morning with this intention.
+10025,mixed,4,0.494,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10026,overwhelmed,3,0.792,0,journaling,within_15_min,You seem overwhelmed. Journaling might help you right now. Try this within the next 15 minutes when you have a moment.
+10027,mixed,5,0.382,1,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10028,mixed,5,0.772,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10029,overwhelmed,5,0.983,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10030,calm,3,0.844,0,rest,tonight,You seem calm. Rest might help you right now. Tonight before bed would be a good time for this.
+10031,mixed,4,0.47,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10032,overwhelmed,3,0.341,1,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10033,overwhelmed,1,0.942,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10034,neutral,3,0.855,0,light_planning,tomorrow_morning,You seem balanced right now — a great state for light planning or organizing your thoughts. Consider starting tomorrow morning with this intention.
+10035,restless,4,0.412,1,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10036,restless,5,0.772,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10037,calm,2,0.74,0,journaling,later_today,You seem calm and centered. A short journaling session could help you stay grounded.
+10038,focused,4,0.925,0,deep_work,within_15_min,You're in a great mental space. This is an excellent time to dive into focused work. Try this within the next 15 minutes when you have a moment.
+10039,mixed,4,0.965,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10040,mixed,3,0.643,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10041,overwhelmed,4,0.861,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10042,mixed,4,0.361,1,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10043,calm,1,0.802,0,journaling,tonight,You seem calm and centered. A short journaling session could help you stay grounded. Tonight before bed would be a good time for this.
+10044,calm,1,0.873,0,journaling,tonight,You seem calm and centered. A short journaling session could help you stay grounded. Tonight before bed would be a good time for this.
+10045,restless,5,0.762,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10046,restless,4,0.294,1,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10047,focused,4,0.913,0,deep_work,now,You're in a great mental space. This is an excellent time to dive into focused work. Start now — it only takes a few minutes.
+10048,calm,3,0.335,1,journaling,later_today,You seem calm and centered. A short journaling session could help you stay grounded.
+10049,restless,4,0.854,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10050,restless,4,0.919,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10051,mixed,2,0.218,1,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10052,focused,3,0.456,1,deep_work,now,You're in a great mental space. This is an excellent time to dive into focused work. Start now — it only takes a few minutes.
+10053,restless,5,0.378,1,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10054,overwhelmed,5,0.927,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10055,mixed,5,0.806,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10056,focused,2,0.958,0,deep_work,within_15_min,You're in a great mental space. This is an excellent time to dive into focused work. Try this within the next 15 minutes when you have a moment.
+10057,overwhelmed,5,0.796,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10058,overwhelmed,3,0.84,0,journaling,within_15_min,You seem overwhelmed. Journaling might help you right now. Try this within the next 15 minutes when you have a moment.
+10059,mixed,3,0.868,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10060,mixed,2,0.473,0,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10061,neutral,5,0.447,1,light_planning,tomorrow_morning,You seem balanced right now — a great state for light planning or organizing your thoughts. Consider starting tomorrow morning with this intention.
+10062,calm,3,0.835,0,journaling,tonight,You seem calm and centered. A short journaling session could help you stay grounded. Tonight before bed would be a good time for this.
+10063,restless,2,0.626,0,movement,within_15_min,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Try this within the next 15 minutes when you have a moment.
+10064,neutral,3,0.868,0,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10065,restless,3,0.347,1,movement,within_15_min,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Try this within the next 15 minutes when you have a moment.
+10066,restless,3,0.768,0,movement,tonight,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Tonight before bed would be a good time for this.
+10067,restless,5,0.439,1,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10068,overwhelmed,5,0.971,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10069,mixed,3,0.59,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10070,restless,1,0.802,0,movement,now,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Start now — it only takes a few minutes.
+10071,mixed,4,0.843,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10072,neutral,1,0.543,0,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10073,calm,4,0.614,0,rest,tonight,You seem calm. Rest might help you right now. Tonight before bed would be a good time for this.
+10074,mixed,1,0.967,0,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10075,neutral,4,0.687,0,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10076,mixed,2,0.957,0,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10077,restless,4,0.303,1,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10078,restless,5,0.547,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10079,restless,4,0.786,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10080,overwhelmed,4,0.453,1,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10081,restless,3,0.963,0,movement,now,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Start now — it only takes a few minutes.
+10082,neutral,2,0.437,1,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10083,neutral,3,0.42,1,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10084,overwhelmed,2,0.439,1,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10085,calm,1,0.829,0,rest,tonight,You seem calm. Rest might help you right now. Tonight before bed would be a good time for this.
+10086,restless,4,0.438,1,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10087,mixed,4,0.953,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10088,neutral,4,0.493,0,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10089,calm,3,0.883,0,rest,tonight,You seem calm. Rest might help you right now. Tonight before bed would be a good time for this.
+10090,mixed,5,0.939,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10091,overwhelmed,5,0.736,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10092,overwhelmed,4,0.857,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10093,neutral,1,0.272,1,light_planning,tomorrow_morning,You seem balanced right now — a great state for light planning or organizing your thoughts. Consider starting tomorrow morning with this intention.
+10094,focused,4,0.64,0,light_planning,now,You seem focused. Light planning might help you right now. Start now — it only takes a few minutes.
+10095,overwhelmed,4,0.442,1,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10096,overwhelmed,4,0.561,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10097,mixed,3,0.283,1,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10098,overwhelmed,5,0.863,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10099,mixed,3,0.276,1,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10100,mixed,4,0.897,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10101,calm,4,0.83,0,rest,tonight,You seem calm. Rest might help you right now. Tonight before bed would be a good time for this.
+10102,overwhelmed,4,0.466,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10103,calm,5,0.905,0,rest,later_today,You seem calm. Rest might help you right now.
+10104,mixed,4,0.728,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10105,neutral,4,0.304,1,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10106,mixed,2,0.387,1,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10107,focused,2,0.523,0,light_planning,now,You seem focused. Light planning might help you right now. Start now — it only takes a few minutes.
+10108,mixed,2,0.401,1,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10109,neutral,1,0.84,0,light_planning,later_today,You seem balanced right now — a great state for light planning or organizing your thoughts.
+10110,mixed,1,0.733,0,journaling,later_today,You seem to be processing several things. Writing it out can bring clarity.
+10111,overwhelmed,5,0.551,0,box_breathing,now,You seem quite overwhelmed right now. Let's slow things down — try a short breathing exercise to reset. Start now — it only takes a few minutes.
+10112,mixed,3,0.839,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10113,calm,3,0.754,0,rest,later_today,You seem calm. Rest might help you right now.
+10114,restless,3,0.297,1,movement,now,There's a restless energy in your reflection. A brief walk or stretch might help you settle. Start now — it only takes a few minutes.
+10115,calm,3,0.909,0,journaling,tonight,You seem calm and centered. A short journaling session could help you stay grounded. Tonight before bed would be a good time for this.
+10116,overwhelmed,1,0.757,0,journaling,tonight,You seem overwhelmed. Journaling might help you right now. Tonight before bed would be a good time for this.
+10117,restless,5,0.558,0,box_breathing,now,Your mind seems to be racing. A few deep breaths can help you find ground again. Start now — it only takes a few minutes.
+10118,focused,4,0.951,0,deep_work,now,You're in a great mental space. This is an excellent time to dive into focused work. Start now — it only takes a few minutes.
+10119,mixed,4,0.75,0,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
+10120,mixed,3,0.339,1,pause,within_15_min,Your signals are a little mixed. It's okay to pause and check in with yourself. Try this within the next 15 minutes when you have a moment.
